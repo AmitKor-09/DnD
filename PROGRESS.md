@@ -16,7 +16,7 @@ Design intent and full scope live in [PLAN.md](./PLAN.md) — this file tracks e
 | **Status**       | Arc 4 complete; between-phase work closed out                                                    |
 | **Summary**      | Ten phases done. **371 tests**, CI green. Sign-in, realtime sync, and campaign play all working. |
 | **Caveats**      | Content is a vertical slice — that is what Phase 11 fixes. House rules still edited as raw JSON. |
-| **Repo**         | https://github.com/BroJustLeaveMeAlone/DnD                                                       |
+| **Repo**         | https://github.com/AmitKor-09/DnD                                                       |
 | **Next up**      | Phase 11 — both SRD editions in full, then Phase 12 visual design                                |
 
 ---
@@ -139,7 +139,7 @@ someone would choose to use.
 ### CI
 
 - [x] GitHub Actions workflow: install → migrate → format → lint → typecheck → test → build
-- [x] Remote wired to https://github.com/BroJustLeaveMeAlone/DnD
+- [x] Remote wired to https://github.com/AmitKor-09/DnD
 - [x] **CI verified green** on Node 24 against a real Postgres service container.
       First run failed: `pnpm/action-setup` rejects a `version` input when
       `packageManager` is set in package.json. Fixed by dropping the input.
@@ -689,7 +689,7 @@ reports only generically — which is exactly the case the custom error messages
 
 Every commit was authored as the assistant, with `Co-Authored-By` and session trailers on
 thirteen of them. All sixteen commits were rewritten to the project owner
-(`BroJustLeaveMeAlone`, GitHub no-reply address) and the trailers stripped.
+(`AmitKor-09`, GitHub no-reply address) and the trailers stripped.
 
 The no-reply address was chosen over the real one deliberately: GitHub still links every commit to
 the account, but a public repository never carries a harvestable address.
